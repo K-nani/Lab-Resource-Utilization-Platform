@@ -252,7 +252,7 @@ export function RenderLiveCheckModal({
 
               <p className="text-xs text-amber-900/90 dark:text-amber-200/90 leading-relaxed">
                 Checking the server. Render
-                free-tier instances may take 30–60 seconds
+                free-tier instances may take 3-4 minutes
                 to start. Please wait while the server
                 responds...
               </p>
